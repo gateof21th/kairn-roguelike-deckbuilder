@@ -1,0 +1,30 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Last Light — Keeper of the Drowned Coast</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<div id="sky" aria-hidden="true"></div>
+<header id="topbar">
+  <div id="brand">LAST&nbsp;LIGHT</div>
+  <div id="runstats" class="hidden">
+    <span id="stat-hp" title="Health"></span>
+    <span id="stat-gold" title="Salvage (gold)"></span>
+    <span id="stat-floor" title="Floor of the ascent"></span>
+    <span id="stat-relics" title="Relics"></span>
+  </div>
+  <div id="topbtns">
+    <button id="btn-deck" class="chip hidden">Deck <b id="deck-count">0</b></button>
+    <button id="btn-help" class="chip">? Help</button>
+    <button id="btn-sound" class="chip">Sound: on</button>
+  </div>
+</header>
+<main id="stage"></main>
+<div id="overlay" class="hidden"></div>
+<div id="toast" class="hidden"></div>
+<script type="module" src="src/main.js"></script>
+</body>
+</html>
